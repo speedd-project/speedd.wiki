@@ -15,3 +15,6 @@ Install the following software:
 You should be able to run unit tests without storm and kafka installed. Unit tests run storm and kafka in embedded mode downloading required modules using maven dependency resolution mechanism. For running end-to-end scenarios storm and kafka must be installed and configured on every machine that is meant to be running as SPEEDD server.
 
 ## Developing in a virtual machine
+  1. Install Oracle VM Virtual Box software on your machine
+  2. Download VM image (.ova file) from the project's FTP server (contact @anskarl for details and permissions)
+  3. Import the .ova file and create a new virtual machine.
