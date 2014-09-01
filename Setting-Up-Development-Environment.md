@@ -30,3 +30,7 @@ You should be able to run unit tests without storm and kafka installed. Unit tes
     2. sudo ./start-speedd-runtime
     3. open another terminal window, cd to ~livlab/speedd/speedd-runtime/scripts and run "./show-actions" script
     4. in the first terminal, run ./playevents simple-event.json
+
+## Getting and building the source code for speedd-runtime
+If you use the virtual machine as your development environment, you can skip this step because you already have the git repository and the dependencies ready on the machine (under ~livlab/ directory). Make sure though to pull the latest changes from github (see step 6 above).
+To download and build the code follow instructions in the speedd-runtime [README](https://github.com/speedd-project/speedd/blob/master/README.md) file.
