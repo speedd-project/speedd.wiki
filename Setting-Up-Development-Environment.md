@@ -5,13 +5,13 @@ There are two options for development environment:
 ## Setup development environment on your machine
 Install the following software:
   1. [JDK 1.7](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html)
-  2. Eclipse (Kepler) with the following plugins (choose Java EE IDE packaging)
-    * m2e - Maven integration for Eclipse
-    * eGit - Git plugin for Eclipse
-  3. Maven
-  4. Git
-  5. storm 0.9.2-incubating
-  6. kafka 2.8.0-0.8.1.1
+  2. [Eclipse (Kepler)](http://www.eclipse.org/downloads/packages/eclipse-ide-java-ee-developers/keplerr) with the following plugins (choose Java EE IDE packaging)
+    * [m2e](https://www.eclipse.org/m2e/) - Maven integration for Eclipse
+    * [eGit](http://www.eclipse.org/egit/) - Git plugin for Eclipse
+  3. [Maven](http://maven.apache.org/download.cgi)
+  4. [Git client](http://git-scm.com/downloads)
+  5. [storm 0.9.2-incubating](https://storm.incubator.apache.org/downloads.html)
+  6. [kafka 2.8.0-0.8.1.1](http://kafka.apache.org/downloads.html)
 You should be able to run unit tests without storm and kafka installed. Unit tests run storm and kafka in embedded mode downloading required modules using maven dependency resolution mechanism. For running end-to-end scenarios storm and kafka must be installed and configured on every machine that is meant to be running as SPEEDD server.
 
 ## Developing in a virtual machine
