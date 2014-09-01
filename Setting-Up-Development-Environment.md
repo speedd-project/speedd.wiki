@@ -12,6 +12,7 @@ Install the following software:
   4. [Git client](http://git-scm.com/downloads)
   5. [storm 0.9.2-incubating](https://storm.incubator.apache.org/downloads.html)
   6. [kafka 2.8.0-0.8.1.1](http://kafka.apache.org/downloads.html)
+
 You should be able to run unit tests without storm and kafka installed. Unit tests run storm and kafka in embedded mode downloading required modules using maven dependency resolution mechanism. For running end-to-end scenarios storm and kafka must be installed and configured on every machine that is meant to be running as SPEEDD server.
 
 ## Developing in a virtual machine
