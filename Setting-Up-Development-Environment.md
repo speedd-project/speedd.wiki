@@ -4,7 +4,7 @@ There are two options for development environment:
 
 ## Setup development environment on your machine
 Install the following software:
-  1. JDK 1.7
+  1. [JDK 1.7](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html)
   2. Eclipse (Kepler) with the following plugins (choose Java EE IDE packaging)
     * m2e - Maven integration for Eclipse
     * eGit - Git plugin for Eclipse
@@ -15,8 +15,8 @@ Install the following software:
 You should be able to run unit tests without storm and kafka installed. Unit tests run storm and kafka in embedded mode downloading required modules using maven dependency resolution mechanism. For running end-to-end scenarios storm and kafka must be installed and configured on every machine that is meant to be running as SPEEDD server.
 
 ## Developing in a virtual machine
-  1. Install Oracle VM Virtual Box software on your machine
-  2. Download VM image (.ova file) from the project's FTP server (contact @anskarl for details and permissions)
+  1. Install [Oracle VM Virtual Box](https://www.virtualbox.org/wiki/Downloads) software on your machine
+  2. Download VM image (.ova file) from the project's [FTP server](sftp://speedduser@143.233.226.91/VMs/speedd-dev-v0.1.ova) (~ 8Gb).
   3. Import the .ova file and create a new virtual machine.
   4. Start the VM and login with user livlab (password is "livlab")
   5. Open a terminal and update project code from github repository:
