@@ -17,7 +17,7 @@ You should be able to run unit tests without storm and kafka installed. Unit tes
 
 ## Developing in a virtual machine
   1. Install [Oracle VM Virtual Box](https://www.virtualbox.org/wiki/Downloads) software on your machine
-  2. Download VM image (.ova file) from the project's [FTP server](sftp://speedduser@143.233.226.91/VMs/speedd-dev-v0.1.ova) (~ 8Gb).
+  2. Download VM image (.ova file) from the project's [FTP server: sftp://speedduser@143.233.226.91/VMs/speedd-dev-v0.1.ova](sftp://speedduser@143.233.226.91/VMs/speedd-dev-v0.1.ova) (~ 8Gb).
   3. Import the .ova file and create a new virtual machine.
   4. Start the VM and login with user livlab (password is "livlab")
   5. Open a terminal and update project code from github repository:
