@@ -1,0 +1,2 @@
+To enable independent work of all project partners we adhere to the "[fork & pull](https://help.github.com/articles/using-pull-requests/#fork--pull)" model: project members fork speedd repository and push changes to their personal forks. To contribute your code to the project's repository, create a pull request and it will be processed by one of the members who have write access to the repository.
+Read more about how to work with pull requests [in this article](https://help.github.com/articles/using-pull-requests/)
